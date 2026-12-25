@@ -1,18 +1,18 @@
 {
   "active_avg7": 276,
-  "active_kcal": 8,
+  "active_kcal": 88,
   "calories_in": null,
   "calories_target": 2150,
   "carbs": null,
   "date": "2026-12-25",
   "exercise_avg7": 23,
-  "exercise_min": 1,
+  "exercise_min": 9,
   "fat": null,
   "meals_recorded": false,
   "protein": null,
-  "resting_hr": null,
+  "resting_hr": 62,
   "sleep_hours": 5.3,
-  "steps": 80,
-  "steps_avg7": 5373,
-  "updated_at": "2026-12-25T07:00+09:00"
+  "steps": 2113,
+  "steps_avg7": 5372,
+  "updated_at": "2026-12-25T13:00+09:00"
 }
